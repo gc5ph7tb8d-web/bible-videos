@@ -1,0 +1,7 @@
+Relief “Agony in the Garden” by Veit Stoss: WirtualneMuzeaMalopolski (CC0) https://sketchfab.com/3d-models/9954259d0dbe4fe8bc8f2e8606a4d782
+“Crucified Christ” from St. Jadwiga’s hospital: WirtualneMuzeaMalopolski (CC0) https://sketchfab.com/3d-models/d2404e52b2d144e18f0621903c98c06a
+Gothic chalice: WirtualneMuzeaMalopolski (CC BY) https://sketchfab.com/3d-models/3a6e31a795034157b43fdfa835ff1720
+Angel (old marble version): SebastianSosnowski (CC BY) https://sketchfab.com/3d-models/2c879fc654b44f5e8d12527948535b51
+Music: our own score, played with the FluidR3 GM sound bank (MIT licence)
+Voice: AI voice (Google Gemini TTS)
+Font: Cinzel (OFL)
